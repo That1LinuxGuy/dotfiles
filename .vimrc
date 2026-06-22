@@ -1,3 +1,5 @@
+syntax on
+filetype plugin indent on
 set number          " Show line numbers
 set relativenumber  " Show relative numbers on lines
 set hlsearch        " Highlight search results

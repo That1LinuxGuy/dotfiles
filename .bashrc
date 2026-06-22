@@ -22,14 +22,36 @@ if [ -d ~/.bashrc.d ]; then
         fi
     done
 fi
+
+# added paths on local machine
+export PATH=/home/shelby/.opencode/bin:$PATH
+export PATH=$PATH:/usr/local/go/bin
+export PATH=$PATH:/home/shelby/Projects/code/go
+
+EDITOR=vim
 unset rc
+
+# nixos commands
+alias sysrb="sudo nixos-rebuild switch --flake ~/Projects/homelab"
+alias sysgc="sudo nix-collect-garbage --delete-older-than"
+
 alias b='ssh bulbasaur.spangled-vibes.ts.net'
 alias s='ssh squirtle.spangled-vibes.ts.net'
 alias c='ssh charmander.spangled-vibes.ts.net'
-alias ff='fastfetch'
+
+# kubernetes commands
 alias k='kubectl'
 alias kgp='kubectl get pods'
 alias kga='kubectl get all'
 alias kgns='kubectl get ns'
+
+# system commands
 alias ...='cd ../..'
 alias ....='cd ../../..'
+alias ff='fastfetch'
+alias cdh='cd ~/Projects/homelab'
+
+# git commands
+alias ga='git add .'
+alias gcm='git commit -m'
+alias gpu='git push -u origin'
